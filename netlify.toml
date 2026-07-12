@@ -1,0 +1,8 @@
+[build]
+  publish = "anti_kuddus_protocol"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/summarize"
+  to = "/.netlify/functions/summarize"
+  status = 200

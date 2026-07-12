@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anti-Kuddus Protocol — Empowering Students Through Safe Reporting, Smart Governance, and AI-Assisted Learning.">
+    <title>Anti-Kuddus Protocol — Digital Classroom Governance</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/landing.css">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236c63ff'/%3E%3Cstop offset='1' stop-color='%2300d4aa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Cpath d='M50 10L21 23V47C21 68 33 85 50 92C67 85 79 68 79 47V23L50 10Z' fill='white'/%3E%3Cpath d='M35 49L45 59L66 36' stroke='%236c63ff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Animated Background -->
+    <div class="landing-bg" aria-hidden="true">
+        <div class="landing-bg__orb landing-bg__orb--1"></div>
+        <div class="landing-bg__orb landing-bg__orb--2"></div>
+        <div class="landing-bg__orb landing-bg__orb--3"></div>
+        <div class="landing-bg__grid"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="landing-nav" role="navigation" aria-label="Main navigation">
+        <div class="container flex--between">
+            <div class="landing-nav__logo">
+                <div class="navbar__logo-icon"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5L4.5 5.5V11C4.5 15.8 7.6 20.2 12 21.5C16.4 20.2 19.5 15.8 19.5 11V5.5L12 2.5Z" fill="white"/><path d="M8.5 12L10.8 14.3L15.5 9.2" stroke="#6c63ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+                <span>AKP</span>
+            </div>
+            <div class="flex" style="gap: var(--space-3); align-items:center;">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode"></button>
+                <a href="login.html" class="btn btn--secondary btn--sm" id="nav-signin">Sign In</a>
+                <a href="setup.html" class="btn btn--primary btn--sm" id="nav-signup">
+                    Sign Up
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main id="main">
+        <section class="hero" aria-label="Hero section">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__badge animate-in">
+                        <span class="badge badge--primary">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            <span id="hero-badge-text">Digital Classroom Governance Platform</span>
+                        </span>
+                    </div>
+
+                    <h1 class="hero__title">
+                        <span class="hero__title-line">Anti-Kuddus</span>
+                        <span class="hero__title-line text-gradient">Protocol</span>
+                    </h1>
+
+                    <p class="hero__subtitle">
+                        Empowering Students Through Safe Reporting, Smart Governance, and AI-Assisted Learning.
+                    </p>
+
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-value" data-count="6">6</span>
+                            <span class="hero__stat-label">Modules</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-value" id="stat-students">--</span>
+                            <span class="hero__stat-label">Students</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-value">100%</span>
+                            <span class="hero__stat-label">Anonymous</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features" aria-label="Features">
+            <div class="container">
+                <div class="section__header text-center">
+                    <h2 class="section__title">Powerful Modules</h2>
+                    <p class="section__subtitle">Everything you need for a fair and transparent classroom</p>
+                </div>
+
+                <div class="features__grid stagger-children">
+                    <!-- Complaint Portal -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="complaint">
+                        <div class="feature-card__icon feature-card__icon--purple">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Anonymous Complaints</h3>
+                        <p class="feature-card__desc">Report misconduct safely without revealing your identity. Track warning levels in real-time.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">Anonymous</span>
+                            <span class="chip">Secure</span>
+                        </div>
+                    </div>
+
+                    <!-- Seat Planner -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="seats">
+                        <div class="feature-card__icon feature-card__icon--teal">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Seat Planner</h3>
+                        <p class="feature-card__desc">Generate fair seating arrangements automatically using a smart height-based algorithm.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">Algorithm</span>
+                            <span class="chip">Visual</span>
+                        </div>
+                    </div>
+
+                    <!-- AI Study Assistant -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="study">
+                        <div class="feature-card__icon feature-card__icon--blue">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">AI Study Assistant</h3>
+                        <p class="feature-card__desc">Paste your syllabus and get instant AI-powered summaries using Google Gemini.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">AI Powered</span>
+                            <span class="chip">Gemini</span>
+                        </div>
+                    </div>
+
+                    <!-- Corruption Ledger -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="corruption">
+                        <div class="feature-card__icon feature-card__icon--amber">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V9l7-5 7 5v11"/><path d="M9 20v-5h6v5"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Corruption Ledger</h3>
+                        <p class="feature-card__desc">Track stolen food and unauthorized charges with visual charts and statistics.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">Analytics</span>
+                            <span class="chip">Charts</span>
+                        </div>
+                    </div>
+
+                    <!-- SOS Rescue -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="sos">
+                        <div class="feature-card__icon feature-card__icon--red">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">SOS Rescue</h3>
+                        <p class="feature-card__desc">One-tap emergency alert system. Notify captains instantly with your location.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">Emergency</span>
+                            <span class="chip">Real-time</span>
+                        </div>
+                    </div>
+
+                    <!-- Rule Checker -->
+                    <div class="feature-card glass-card glass-card--clickable" data-feature="rules">
+                        <div class="feature-card__icon feature-card__icon--green">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Rule Checker</h3>
+                        <p class="feature-card__desc">Verify any school rule claim instantly. No more fake rules from anyone.</p>
+                        <div class="feature-card__tags">
+                            <span class="chip">Verification</span>
+                            <span class="chip">Official</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works section" aria-label="How it works">
+            <div class="container">
+                <div class="section__header text-center">
+                    <h2 class="section__title">How It Works</h2>
+                    <p class="section__subtitle">Three simple steps to a better classroom</p>
+                </div>
+
+                <div class="steps stagger-children">
+                    <div class="step glass-card glass-card--static">
+                        <div class="step__number">1</div>
+                        <h3 class="step__title">Login Securely</h3>
+                        <p class="step__desc">Enter your roll number and name. Your identity stays protected for all anonymous features.</p>
+                    </div>
+
+                    <div class="step__connector" aria-hidden="true">
+                        <svg width="40" height="24" viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12h36m-6-6 6 6-6 6" stroke="rgba(108,99,255,0.4)"/></svg>
+                    </div>
+
+                    <div class="step glass-card glass-card--static">
+                        <div class="step__number">2</div>
+                        <h3 class="step__title">Choose a Module</h3>
+                        <p class="step__desc">Navigate to any of the 6 powerful modules from your personal dashboard.</p>
+                    </div>
+
+                    <div class="step__connector" aria-hidden="true">
+                        <svg width="40" height="24" viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12h36m-6-6 6 6-6 6" stroke="rgba(108,99,255,0.4)"/></svg>
+                    </div>
+
+                    <div class="step glass-card glass-card--static">
+                        <div class="step__number">3</div>
+                        <h3 class="step__title">Take Action</h3>
+                        <p class="step__desc">Report, plan, study, track, alert, or verify — all in one unified platform.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <div class="navbar__logo-icon"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5L4.5 5.5V11C4.5 15.8 7.6 20.2 12 21.5C16.4 20.2 19.5 15.8 19.5 11V5.5L12 2.5Z" fill="white"/><path d="M8.5 12L10.8 14.3L15.5 9.2" stroke="#6c63ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+                        <span>Anti-Kuddus Protocol</span>
+                    </div>
+                    <p class="footer__tagline">Empowering classrooms everywhere</p>
+                </div>
+                <div class="footer__links">
+                    <a href="#features">Features</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Algonova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var config = Storage.get('config');
+
+            if (config && config.setupComplete) {
+                var badge = document.getElementById('hero-badge-text');
+                if (badge) badge.textContent = config.schoolName + ' — Class ' + config.className;
+
+                var statEl = document.getElementById('stat-students');
+                if (statEl) statEl.textContent = config.studentCount;
+            }
+        });
+    </script>
+</body>
+</html>
